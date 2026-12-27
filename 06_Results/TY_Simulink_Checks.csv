@@ -1,0 +1,5 @@
+Model,MaxAbsoluteError,Passed
+TY_Magic_Formula,2.27373675443232e-12,1
+TY_Longitudinal,3.63797880709171e-12,1
+TY_Lateral,4.54747350886464e-12,1
+TY_Combined_Slip,1.81898940354586e-12,1

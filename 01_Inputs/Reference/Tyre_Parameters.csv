@@ -1,0 +1,17 @@
+Parameter,Value,Unit,Description
+Fz0,3000,N,Nominal vertical load
+Bx,14,[-],Longitudinal stiffness factor
+Cx,1.65,[-],Longitudinal shape factor
+mux0,1.65,[-],Nominal longitudinal friction amplitude
+Ex,0.20,[-],Longitudinal curvature factor
+nx,0.12,[-],Longitudinal load sensitivity exponent
+By,12,1/rad,Lateral stiffness factor
+Cy,1.45,[-],Lateral shape factor
+muy0,1.80,[-],Nominal lateral friction amplitude
+Ey,-0.20,[-],Lateral curvature factor
+ny,0.18,[-],Lateral load sensitivity exponent
+Kgamma,0.12,[-],Equivalent slip angle per rad of camber
+Cgamma,12,1/rad^2,Camber grip loss coefficient
+trail0,0.055,m,Reference pneumatic trail
+trailDecay,0.12,rad,Pneumatic trail decay slip angle
+nt,0.10,[-],Pneumatic trail load exponent

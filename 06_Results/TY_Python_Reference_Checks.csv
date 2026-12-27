@@ -1,0 +1,12 @@
+Test,Passed
+Zero slip,True
+Longitudinal symmetry,True
+Lateral symmetry,True
+Longitudinal stiffness,True
+Cornering stiffness,True
+No contact,True
+Load sensitivity,True
+Combined force limit,True
+Combined pure slip,True
+Camber thrust sign,True
+Aligning moment sign,True
